@@ -2029,14 +2029,14 @@
   menhir = buildGrammar {
     passthru.name = "menhir";
     language = "menhir";
-    version = "0.0.0+rev=be8866a6bcc2b563ab0de895af69daeffa88fe70";
+    version = "0.0.0+rev=c627248d76a61be0bd8114f0b11e6320eb83666e";
     src = fetchFromGitHub {
-      owner = "Kerl13";
+      owner = "tmcgilchrist";
       repo = "tree-sitter-menhir";
-      rev = "be8866a6bcc2b563ab0de895af69daeffa88fe70";
-      hash = "sha256-CQVEQurf8Ur5xnz+g7e1nck0a32o4oeMOT78thjx8MQ=";
+      rev = "c627248d76a61be0bd8114f0b11e6320eb83666e";
+      hash = "sha256-fM5YLdtHMqY49yctIizrGUJ7dyZeHuZJianJQGNdIWU=";
     };
-    meta.homepage = "https://github.com/Kerl13/tree-sitter-menhir";
+    meta.homepage = "https://github.com/tmcgilchrist/tree-sitter-menhir";
   };
   mermaid = buildGrammar {
     passthru.name = "mermaid";
