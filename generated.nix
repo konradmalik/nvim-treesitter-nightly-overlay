@@ -1136,14 +1136,14 @@
   go = buildGrammar {
     passthru.name = "go";
     language = "go";
-    version = "0.0.0+rev=2346a3ab1bb3857b48b29d779a1ef9799a248cd7";
+    version = "0.0.0+rev=8a58344a705a0a2bc6cbfe8a47889505c7e989d5";
     src = fetchFromGitHub {
-      owner = "tree-sitter";
+      owner = "stefanvanburen";
       repo = "tree-sitter-go";
-      rev = "2346a3ab1bb3857b48b29d779a1ef9799a248cd7";
-      hash = "sha256-fifTM/m2Mxd7kpJBlzwWGheAKGq6QbbzyxpBSyplYa0=";
+      rev = "8a58344a705a0a2bc6cbfe8a47889505c7e989d5";
+      hash = "sha256-VSyJDDKZLtlcBVfrGvNyTxLVYpfVHWLZM6EMn3Uj8Mg=";
     };
-    meta.homepage = "https://github.com/tree-sitter/tree-sitter-go";
+    meta.homepage = "https://github.com/stefanvanburen/tree-sitter-go";
   };
   goctl = buildGrammar {
     passthru.name = "goctl";
