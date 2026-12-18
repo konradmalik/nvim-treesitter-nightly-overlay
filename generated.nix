@@ -621,6 +621,7 @@
       hash = "sha256-sepmaKnpbj/bgMBa06ksQFOMPtcCqGaINiJqFBJN/0Y=";
     };
     meta.homepage = "https://github.com/rydesun/tree-sitter-dot";
+    generate = true;
   };
   doxygen = buildGrammar {
     passthru.name = "doxygen";
@@ -707,6 +708,7 @@
       hash = "sha256-UPq62MkfGFh9m/UskoB9uBDIYOcotITCJXDyrbg/wKY=";
     };
     meta.homepage = "https://github.com/connorlay/tree-sitter-eex";
+    generate = true;
   };
   elixir = buildGrammar {
     passthru.name = "elixir";
@@ -1045,6 +1047,7 @@
       hash = "sha256-MjoY1tlVZgN6JqoTjhhg0zSdHzc8yplMr8824sfIKp8=";
     };
     meta.homepage = "https://github.com/shunsambongi/tree-sitter-gitignore";
+    generate = true;
   };
   gleam = buildGrammar {
     passthru.name = "gleam";
@@ -1216,6 +1219,7 @@
       hash = "sha256-Tode7W05xaOKKD5QOp3rayFgLEOiMJUeGpVsIrizxto=";
     };
     meta.homepage = "https://github.com/omertuc/tree-sitter-go-work";
+    generate = true;
   };
   gpg = buildGrammar {
     passthru.name = "gpg";
@@ -1240,6 +1244,7 @@
       hash = "sha256-NvE9Rpdp4sALqKSRWJpqxwl6obmqnIIdvrL1nK5peXc=";
     };
     meta.homepage = "https://github.com/bkegley/tree-sitter-graphql";
+    generate = true;
   };
   gren = buildGrammar {
     passthru.name = "gren";
@@ -1300,6 +1305,7 @@
       hash = "sha256-CaP4AgWHfUilze6HREQR3ah3AiOpphpFsxEkjp/Gs38=";
     };
     meta.homepage = "https://github.com/slackhq/tree-sitter-hack";
+    generate = true;
   };
   hare = buildGrammar {
     passthru.name = "hare";
@@ -1385,6 +1391,7 @@
       hash = "sha256-NsTf3DR3gHVMYZDmTNvThB5bJcDwTcJ1+3eJhvsiDn8=";
     };
     meta.homepage = "https://github.com/winston0410/tree-sitter-hjson";
+    generate = true;
     requires = [ "json" ];
   };
   hlsl = buildGrammar {
@@ -1648,6 +1655,7 @@
       hash = "sha256-WEsiDsZEFTGC3s0awYE8rN/fsRML7CePKOXUbL+Fujc=";
     };
     meta.homepage = "https://github.com/flurie/tree-sitter-jq";
+    generate = true;
   };
   jsdoc = buildGrammar {
     passthru.name = "jsdoc";
@@ -2147,6 +2155,7 @@
       hash = "sha256-e/LpQUL3UHHko4QvMeT40LCvPZRT7xTGZ9z1Zaboru4=";
     };
     meta.homepage = "https://github.com/alemuller/tree-sitter-ninja";
+    generate = true;
   };
   nix = buildGrammar {
     passthru.name = "nix";
@@ -2796,6 +2805,7 @@
       hash = "sha256-sCjSS6iunij2SXHNzQcTq0HKawH9i5h/vQ6yl77opXw=";
     };
     meta.homepage = "https://github.com/bamonroe/tree-sitter-rnoweb";
+    generate = true;
   };
   robot = buildGrammar {
     passthru.name = "robot";
@@ -2940,6 +2950,7 @@
       hash = "sha256-BFtMT6eccBWUyq6b8UXRAbB1R1XD3CrrFf1DM3aUI5c=";
     };
     meta.homepage = "https://github.com/serenadeai/tree-sitter-scss";
+    generate = true;
     requires = [ "css" ];
   };
   sflog = buildGrammar {
@@ -3221,6 +3232,7 @@
       hash = "sha256-Fn/pF8yvU+Ll7WmoMHnEcNxb3dsfNhuKhXA1UgXeviA=";
     };
     meta.homepage = "https://github.com/connorlay/tree-sitter-surface";
+    generate = true;
   };
   svelte = buildGrammar {
     passthru.name = "svelte";
@@ -3271,6 +3283,7 @@
       hash = "sha256-AGhGYomrMe6Wj+EHLQT4v0BiU4jxhxXpVQkU2xU/1ZI=";
     };
     meta.homepage = "https://github.com/RaafatTurki/tree-sitter-sxhkdrc";
+    generate = true;
   };
   systemtap = buildGrammar {
     passthru.name = "systemtap";
@@ -3454,6 +3467,7 @@
       hash = "sha256-OeAh51rcFTiexAraRzIZUR/A8h9RPwKY7rmtc3ZzoRQ=";
     };
     meta.homepage = "https://github.com/arnarg/tree-sitter-todotxt";
+    generate = true;
   };
   toml = buildGrammar {
     passthru.name = "toml";
@@ -3657,6 +3671,7 @@
       hash = "sha256-2TJJ+69E7FXoe8I2bxJVeSSeN9YTvKnvUi72azZLhy4=";
     };
     meta.homepage = "https://github.com/vala-lang/tree-sitter-vala";
+    generate = true;
   };
   vento = buildGrammar {
     passthru.name = "vento";
@@ -3754,6 +3769,7 @@
       hash = "sha256-voLkcJ/062hzipb3Ak/mgQvFbrLUJdnXq1IupzjMJXA=";
     };
     meta.homepage = "https://github.com/szebniok/tree-sitter-wgsl";
+    generate = true;
   };
   wgsl_bevy = buildGrammar {
     passthru.name = "wgsl_bevy";
@@ -3864,6 +3880,7 @@
       hash = "sha256-6EIK1EStHrUHBLZBsZqd1LL05ZAJ6PKUyIzBBsTVjO8=";
     };
     meta.homepage = "https://github.com/Hubro/tree-sitter-yang";
+    generate = true;
   };
   yuck = buildGrammar {
     passthru.name = "yuck";
