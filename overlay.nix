@@ -7,10 +7,35 @@ let
   overrides = prev: {
   };
 
+  # nixpkgs' buildGrammar runs a bare `tree-sitter generate`, which evaluates
+  # grammar.js with node and fails for grammars that `require` npm packages.
+  # Mirror nvim-treesitter's install.lua `do_generate` instead: generate from
+  # src/grammar.json (unless generate_from_json = false), with the ABI of the
+  # libtree-sitter neovim links (vim.treesitter.language_version) and the
+  # native JS runtime.
+  buildGrammar =
+    {
+      generate ? false,
+      generateFromJson ? true,
+      ...
+    }@args:
+    tree-sitter.buildGrammar (
+      removeAttrs args [ "generateFromJson" ]
+      // lib.optionalAttrs generate {
+        env = (args.env or { }) // {
+          TREE_SITTER_JS_RUNTIME = "native";
+        };
+        preBuild = ''
+          abi=$(sed -n 's/^#define TREE_SITTER_LANGUAGE_VERSION //p' ${lib.getDev tree-sitter}/include/tree_sitter/api.h)
+          tree-sitter generate --abi "$abi" ${lib.optionalString generateFromJson "src/grammar.json"}
+        '';
+      }
+    );
+
   generatedGrammars =
     let
       generated = callPackage ./generated.nix {
-        inherit (tree-sitter) buildGrammar;
+        inherit buildGrammar;
       };
     in
     lib.overrideExisting generated (overrides generated);
