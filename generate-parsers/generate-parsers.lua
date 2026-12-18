@@ -16,6 +16,7 @@ local function fmt_grammar(grammar)
         string.format('meta.homepage = "%s";', grammar.meta.homepage),
     }
     if grammar.generate then table.insert(lines, string.format("generate = %s;", grammar.generate)) end
+    if grammar.generate_from_json == false then table.insert(lines, "generateFromJson = false;") end
     if grammar.location then table.insert(lines, string.format('location = "%s";', grammar.location)) end
     if grammar.requires then table.insert(lines, string.format("requires = %s;", table_to_nix(grammar.requires))) end
 
@@ -39,6 +40,7 @@ local function generate_grammars(g)
             out:close()
 
             if p.install_info.generate then grammar.generate = p.install_info.generate end
+            grammar.generate_from_json = p.install_info.generate_from_json
             if p.install_info.location then grammar.location = p.install_info.location end
             if p.requires then grammar.requires = p.requires end
             table.insert(output, fmt_grammar(grammar))
