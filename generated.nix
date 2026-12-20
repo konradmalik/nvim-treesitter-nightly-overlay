@@ -237,12 +237,12 @@
   bpftrace = buildGrammar {
     passthru.name = "bpftrace";
     language = "bpftrace";
-    version = "0.0.0+rev=v0.6.1";
+    version = "0.0.0+rev=v0.6.2";
     src = fetchFromGitHub {
       owner = "sgruszka";
       repo = "tree-sitter-bpftrace";
-      tag = "v0.6.1";
-      hash = "sha256-B0Zc/ALNFTdtcghxaQ1NgAzXObZihEyYUE1/ZFKaGM4=";
+      tag = "v0.6.2";
+      hash = "sha256-Hyb8/+GPK8XwSzz6KN3hzHuF89pikArVkWdVg6thP2k=";
     };
     meta.homepage = "https://github.com/sgruszka/tree-sitter-bpftrace";
   };
@@ -2309,12 +2309,12 @@
   perl = buildGrammar {
     passthru.name = "perl";
     language = "perl";
-    version = "0.0.0+rev=v2.1.3";
+    version = "0.0.0+rev=v2.1.4";
     src = fetchFromGitHub {
       owner = "tree-sitter-perl";
       repo = "tree-sitter-perl";
-      tag = "v2.1.3";
-      hash = "sha256-9wVG5nVeQXxT1IBbtFLNpU/Bw8pwHQQ66pqIFKik1OU=";
+      tag = "v2.1.4";
+      hash = "sha256-JKP9GII4h4Q26tV6twarMqtnBjZpHa+xaHub/iaLAoY=";
     };
     meta.homepage = "https://github.com/tree-sitter-perl/tree-sitter-perl";
     generate = true;
