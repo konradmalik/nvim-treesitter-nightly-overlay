@@ -19,11 +19,11 @@
     "nvim-treesitter": {
       "flake": false,
       "locked": {
-        "lastModified": 1797691670,
-        "narHash": "sha256-cOdvVuyOYckiH2i5RSUoeqJ0bCTCsO/Wj6ErGy4JBsg=",
+        "lastModified": 1797932727,
+        "narHash": "sha256-SuLnlmogwUQVMNZ4IPFIv8Fc2NX9IrGEMrw/tP6u93M=",
         "owner": "nvim-treesitter",
         "repo": "nvim-treesitter",
-        "rev": "ac130d8d0b6bbcd7e1bb77c350790739557b224b",
+        "rev": "adb5e8f64e96dd372bc77aab5fdab6bc7544fef0",
         "type": "github"
       },
       "original": {
