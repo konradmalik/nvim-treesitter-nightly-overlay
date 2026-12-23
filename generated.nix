@@ -1707,14 +1707,15 @@
   julia = buildGrammar {
     passthru.name = "julia";
     language = "julia";
-    version = "0.0.0+rev=9b92fddcedb55003b32601238653b121bc46f544";
+    version = "0.0.0+rev=8471574fe9e6d6c0e5015c86a742ed3bfd6a44d6";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-julia";
-      rev = "9b92fddcedb55003b32601238653b121bc46f544";
-      hash = "sha256-VvZHh2JpQ7s9djH13IZFvLYzlsb0+fT8PNnmXGue0iA=";
+      rev = "8471574fe9e6d6c0e5015c86a742ed3bfd6a44d6";
+      hash = "sha256-RZrWs49ddMq86GADdDsTrfliPbLHXSUONzurgUDJO1s=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-julia";
+    generate = true;
   };
   just = buildGrammar {
     passthru.name = "just";
