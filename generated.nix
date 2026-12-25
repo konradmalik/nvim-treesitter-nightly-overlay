@@ -3733,12 +3733,12 @@
   vimdoc = buildGrammar {
     passthru.name = "vimdoc";
     language = "vimdoc";
-    version = "0.0.0+rev=cf5f03718e699c0e37e4f26a4417fb744c714ba2";
+    version = "0.0.0+rev=b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "tree-sitter-vimdoc";
-      rev = "cf5f03718e699c0e37e4f26a4417fb744c714ba2";
-      hash = "sha256-6W+nXb8EMJ+xELUkMwJlcO4UpenRZxapF7jpxV+ymN4=";
+      rev = "b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a";
+      hash = "sha256-/nTXlr7ETPvTKbdyFO9Mg2S6GEQ9rHEQEySXA8EB8g0=";
     };
     meta.homepage = "https://github.com/neovim/tree-sitter-vimdoc";
   };
