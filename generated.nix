@@ -285,12 +285,12 @@
   c_sharp = buildGrammar {
     passthru.name = "c_sharp";
     language = "c_sharp";
-    version = "0.0.0+rev=v0.25.0";
+    version = "0.0.0+rev=v0.25.1";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-c-sharp";
-      tag = "v0.25.0";
-      hash = "sha256-9uLuI5EwUSyMRPqpyGUkqSIS5OkNZLXYQ3+6v3W+5/s=";
+      tag = "v0.25.1";
+      hash = "sha256-CANK7Ofumqc1EnY0LsSo2+zcXby5EaQG4QQysh8uG1c=";
     };
     meta.homepage = "https://github.com/tree-sitter/tree-sitter-c-sharp";
   };
@@ -441,12 +441,12 @@
   cpp = buildGrammar {
     passthru.name = "cpp";
     language = "cpp";
-    version = "0.0.0+rev=c009222808634c1014f82438d4883753516a2c24";
+    version = "0.0.0+rev=70095df84e82f9d022ed884aaf6d002dca0cc11d";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-cpp";
-      rev = "c009222808634c1014f82438d4883753516a2c24";
-      hash = "sha256-SYAs+SgXB+gBpdmyW1r6rZUalZUz45fwE+zbHk1EIFk=";
+      rev = "70095df84e82f9d022ed884aaf6d002dca0cc11d";
+      hash = "sha256-lxQcJ8oFsoMaUY01FO0AL474Zin6kDFYqg9Yx3zSy+0=";
     };
     meta.homepage = "https://github.com/tree-sitter/tree-sitter-cpp";
     requires = [ "c" ];
@@ -651,12 +651,12 @@
   earthfile = buildGrammar {
     passthru.name = "earthfile";
     language = "earthfile";
-    version = "0.0.0+rev=19724a996d344665aac0a3901badb2e278796bf7";
+    version = "0.0.0+rev=64ab242bda32567a0107ecce6408eab0f77718fb";
     src = fetchFromGitHub {
       owner = "glehmann";
       repo = "tree-sitter-earthfile";
-      rev = "19724a996d344665aac0a3901badb2e278796bf7";
-      hash = "sha256-9q6lA1s28ra7BLqvTRU8DrjIq1XChoyKTCdwLveAO+s=";
+      rev = "64ab242bda32567a0107ecce6408eab0f77718fb";
+      hash = "sha256-ksbVtoigG/4zZmqYbb97Ze3+Zm6aqcZ99LVK5R8YvtQ=";
     };
     meta.homepage = "https://github.com/glehmann/tree-sitter-earthfile";
   };
@@ -1236,12 +1236,12 @@
   graphql = buildGrammar {
     passthru.name = "graphql";
     language = "graphql";
-    version = "0.0.0+rev=b1d368c339806d971818a4ca2099763a6c561f56";
+    version = "0.0.0+rev=53ca05c707af1d1d01185452378006881815a203";
     src = fetchFromGitHub {
       owner = "joowani";
       repo = "tree-sitter-graphql";
-      rev = "b1d368c339806d971818a4ca2099763a6c561f56";
-      hash = "sha256-mKvA8SHjsvNwkb4GEgCSKCERy40HW728wwTwtxqboFw=";
+      rev = "53ca05c707af1d1d01185452378006881815a203";
+      hash = "sha256-Ym276/2j8K/385sI8n31E6uoPbhJCCan5nqgcjxu73A=";
     };
     meta.homepage = "https://github.com/joowani/tree-sitter-graphql";
   };
@@ -1707,12 +1707,12 @@
   julia = buildGrammar {
     passthru.name = "julia";
     language = "julia";
-    version = "0.0.0+rev=31529b006385d81b3860c342cfee39764d7d0be1";
+    version = "0.0.0+rev=6a23d82eed30a608be3092a3097f0cb9ea7c8ffb";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-julia";
-      rev = "31529b006385d81b3860c342cfee39764d7d0be1";
-      hash = "sha256-bJu9ibsGCb+ssfuFIVNfyw2tXikyXGOhuIv/R6bQqzM=";
+      rev = "6a23d82eed30a608be3092a3097f0cb9ea7c8ffb";
+      hash = "sha256-TiOKId3kJqE5UrF97Xv0V5fp4tqgxGotSSam4hgCoyo=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-julia";
     generate = true;
@@ -1853,12 +1853,12 @@
   lean = buildGrammar {
     passthru.name = "lean";
     language = "lean";
-    version = "0.0.0+rev=06f4927650edd3e0794fda28f659537fdfd3a2b5";
+    version = "0.0.0+rev=17e58e074025be2404e262a3cc83964f446955a2";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-lean";
-      rev = "06f4927650edd3e0794fda28f659537fdfd3a2b5";
-      hash = "sha256-JjQ6UATMfDdiso0VNX+GoXTf4k8kxc011+oCHrbI+aY=";
+      rev = "17e58e074025be2404e262a3cc83964f446955a2";
+      hash = "sha256-OkSoY5s0GNNsZg89ues3D+dFIGBE7eC48QiIDSo+gqg=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-lean";
   };
@@ -2037,12 +2037,12 @@
   matlab = buildGrammar {
     passthru.name = "matlab";
     language = "matlab";
-    version = "0.0.0+rev=04fc94a9e317dc012e209b9370ec753e69c89834";
+    version = "0.0.0+rev=057bdcc339a102c17e6fe33573e098fa46ffd49e";
     src = fetchFromGitHub {
       owner = "acristoffers";
       repo = "tree-sitter-matlab";
-      rev = "04fc94a9e317dc012e209b9370ec753e69c89834";
-      hash = "sha256-KPta8R4EejyjUS5xCdPlrm/rXx2Mv7Keu9W/FkdrnA4=";
+      rev = "057bdcc339a102c17e6fe33573e098fa46ffd49e";
+      hash = "sha256-wKIxsoxjanKDZY3kETznKUSL2dC9ckfNof5dnb8sRFQ=";
     };
     meta.homepage = "https://github.com/acristoffers/tree-sitter-matlab";
   };
@@ -2334,12 +2334,12 @@
   php = buildGrammar {
     passthru.name = "php";
     language = "php";
-    version = "0.0.0+rev=v0.25.2";
+    version = "0.0.0+rev=v0.26.0";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-php";
-      tag = "v0.25.2";
-      hash = "sha256-gHEWu+kN6gGJSl15R04NBo4XFaBplIPytmL06YyPRh0=";
+      tag = "v0.26.0";
+      hash = "sha256-vpVxN7NvZLVPoG9V4kBvCAIiQLp5gJWiV9RGUSrazKA=";
     };
     meta.homepage = "https://github.com/tree-sitter/tree-sitter-php";
     location = "php";
@@ -2348,12 +2348,12 @@
   php_only = buildGrammar {
     passthru.name = "php_only";
     language = "php_only";
-    version = "0.0.0+rev=v0.25.2";
+    version = "0.0.0+rev=v0.26.0";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-php";
-      tag = "v0.25.2";
-      hash = "sha256-gHEWu+kN6gGJSl15R04NBo4XFaBplIPytmL06YyPRh0=";
+      tag = "v0.26.0";
+      hash = "sha256-vpVxN7NvZLVPoG9V4kBvCAIiQLp5gJWiV9RGUSrazKA=";
     };
     meta.homepage = "https://github.com/tree-sitter/tree-sitter-php";
     location = "php_only";
@@ -2785,12 +2785,12 @@
   rescript = buildGrammar {
     passthru.name = "rescript";
     language = "rescript";
-    version = "0.0.0+rev=d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7";
+    version = "0.0.0+rev=d23cd687d509a5f8adeda8207bae71f704da7c5b";
     src = fetchFromGitHub {
       owner = "rescript-lang";
       repo = "tree-sitter-rescript";
-      rev = "d93f5cb4187bc233e8d76d2b19f4a2fe3084bce7";
-      hash = "sha256-x6LJFhPOouSvGKHtq+UlXWHOnxOTgtYOwxoBfvpCPKE=";
+      rev = "d23cd687d509a5f8adeda8207bae71f704da7c5b";
+      hash = "sha256-H2umyM4dyJDRnOiCoilEr6PSjPus43eYbPDtdDEv3dM=";
     };
     meta.homepage = "https://github.com/rescript-lang/tree-sitter-rescript";
   };
