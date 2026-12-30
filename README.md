@@ -90,4 +90,4 @@ $ nix fmt
 $ nix flake check
 ```
 
-`nix fmt` formats everything through treefmt (`treefmt.nix`), and `nix flake check` checks that formatting.
+`nix fmt` formats everything through treefmt (`treefmt.nix`), and `nix flake check` checks that formatting and builds a small `withPlugins` bundle.

@@ -62,6 +62,24 @@
 
       checks = forAllSystems (pkgs: {
         formatting = (treefmtFor pkgs).config.build.check inputs.self;
+
+        # glimmer_typescript needs ecma only through typescript, caddyfile is only in nixpkgs
+        with-plugins =
+          let
+            bundle = (pkgs.extend overlay).vimPlugins.nvim-treesitter.withPlugins (p: [
+              p.glimmer_typescript
+              p.tree-sitter-caddyfile
+            ]);
+          in
+          pkgs.runCommandLocal "with-plugins" { } ''
+            for lang in glimmer_typescript typescript caddyfile; do
+              test -f ${bundle}/parser/$lang.so || { echo "missing parser: $lang"; exit 1; }
+            done
+            for lang in glimmer_typescript typescript ecma caddyfile; do
+              test -f ${bundle}/queries/$lang/highlights.scm || { echo "missing queries: $lang"; exit 1; }
+            done
+            touch $out
+          '';
       });
 
       formatter = forAllSystems (pkgs: (treefmtFor pkgs).config.build.wrapper);
