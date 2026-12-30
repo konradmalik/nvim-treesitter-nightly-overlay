@@ -37,7 +37,7 @@ In your flake.nix:
     pkgs = import nixpkgs {
       inherit system;
       overlays = [
-        inputs.nvim-treesitter-main.overlays.default
+        inputs.nvim-treesitter-nightly.overlays.default
       ];
     };
 
@@ -53,7 +53,7 @@ _If you are not using any other plugins that depend on `nvim-treesitter`, you ma
 
 ```nix
 overlays = [
-  inputs.nvim-treesitter-main.overlays.default
+  inputs.nvim-treesitter-nightly.overlays.default
   (final: prev: {
     vimPlugins = prev.vimPlugins.extend (
       f: p: {
