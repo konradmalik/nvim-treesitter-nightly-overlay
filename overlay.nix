@@ -74,8 +74,16 @@ let
     let
       grammars = (f (tree-sitter.builtGrammars // builtGrammars));
 
-      # Grammars that are required by a provided grammar
-      required = lib.unique (lib.concatLists (map (g: g.requires or [ ]) grammars));
+      # Grammars that are required by a provided grammar, directly or not
+      toKeys = map (name: {
+        key = name;
+      });
+      required = map (r: r.key) (
+        builtins.genericClosure {
+          startSet = toKeys (lib.concatMap (g: g.requires or [ ]) grammars);
+          operator = r: toKeys (builtGrammars.${r.key}.requires or [ ]);
+        }
+      );
 
       # Append grammars from required that exist in builtGrammars (they actually have a parser)
       # Need to split these out as some "requires" elements from parsers.lua are just queries
