@@ -74,6 +74,9 @@ let
     let
       grammars = (f (tree-sitter.builtGrammars // builtGrammars));
 
+      # nvim-treesitter does not know grammars that only nixpkgs has, those bring their own queries
+      byOrigin = lib.partition (g: g ? passthru.name) grammars;
+
       # Grammars that are required by a provided grammar, directly or not
       toKeys = map (name: {
         key = name;
@@ -94,7 +97,9 @@ let
           builtins.filter (name: builtins.hasAttr name builtGrammars) required
         );
 
-      runtimeQueries = lib.concatStringsSep " " ((map (g: g.passthru.name) grammars) ++ required);
+      runtimeQueries = lib.concatStringsSep " " ((map (g: g.passthru.name) byOrigin.right) ++ required);
+
+      ownQueries = lib.concatMapStringsSep " " (g: "${grammarToPlugin g}/queries/*") byOrigin.wrong;
 
       bundle = final.symlinkJoin {
         name = "nvim-treesitter-bundle";
@@ -111,6 +116,11 @@ let
           mkdir -p $out/queries
           for grammar in ${runtimeQueries}; do
               ln -sfT $src/runtime/queries/$grammar $out/queries/$grammar
+          done
+
+          for queries in ${ownQueries}; do
+              # the glob stays as is when a grammar has no queries
+              if [ -d "$queries" ]; then ln -sfT "$queries" "$out/queries/$(basename "$queries")"; fi
           done
 
           # patch nvim-treesitter with parser bundle path
