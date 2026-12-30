@@ -4,9 +4,6 @@ with prev;
 let
   inherit (neovimUtils) grammarToPlugin;
 
-  overrides = prev: {
-  };
-
   # nixpkgs' buildGrammar runs a bare `tree-sitter generate`, which evaluates
   # grammar.js with node and fails for grammars that `require` npm packages.
   # Mirror nvim-treesitter's install.lua `do_generate` instead: generate from
@@ -32,13 +29,9 @@ let
       }
     );
 
-  generatedGrammars =
-    let
-      generated = callPackage ./generated.nix {
-        inherit buildGrammar;
-      };
-    in
-    lib.overrideExisting generated (overrides generated);
+  generatedGrammars = callPackage ./generated.nix {
+    inherit buildGrammar;
+  };
 
   generatedDerivations = lib.filterAttrs (_: lib.isDerivation) generatedGrammars;
 
