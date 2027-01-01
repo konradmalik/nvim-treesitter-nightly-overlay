@@ -1459,14 +1459,14 @@
   html = buildGrammar {
     passthru.name = "html";
     language = "html";
-    version = "0.0.0+rev=73a3947324f6efddf9e17c0ea58d454843590cc0";
+    version = "0.0.0+rev=7112154f8297daeacebb8b87e4487362ce35bb0c";
     src = fetchFromGitHub {
-      owner = "tree-sitter";
+      owner = "tree-sitter-grammars";
       repo = "tree-sitter-html";
-      rev = "73a3947324f6efddf9e17c0ea58d454843590cc0";
-      hash = "sha256-WT8ZHU4wDNovIAWbHNSvjx6zmaTn8XH3IobsckIVXxg=";
+      rev = "7112154f8297daeacebb8b87e4487362ce35bb0c";
+      hash = "sha256-4ywZfY/fzBEKbNLjeCgz6OujYVAQIhPKZmpw65Y8jno=";
     };
-    meta.homepage = "https://github.com/tree-sitter/tree-sitter-html";
+    meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-html";
     requires = [ "html_tags" ];
   };
   htmldjango = buildGrammar {
@@ -3275,12 +3275,12 @@
   svelte = buildGrammar {
     passthru.name = "svelte";
     language = "svelte";
-    version = "0.0.0+rev=15fc6d113b0ce365275981502b5b360aeb96eb9e";
+    version = "0.0.0+rev=0dd632e59615fdd912c80aab8c98d0f11361a68f";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-svelte";
-      rev = "15fc6d113b0ce365275981502b5b360aeb96eb9e";
-      hash = "sha256-3bmVJ+djv++i6ttWS0MvFXU7RucJSwXx167EtHr1kds=";
+      rev = "0dd632e59615fdd912c80aab8c98d0f11361a68f";
+      hash = "sha256-aW4fY5Ix2qQ2c5RU+hepTvFVTPFtiXVESBCFwoaXkXs=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-svelte";
     requires = [ "html_tags" ];
@@ -3809,12 +3809,12 @@
   vue = buildGrammar {
     passthru.name = "vue";
     language = "vue";
-    version = "0.0.0+rev=8b28a02df3165b67723067d744b0c8987a6335ea";
+    version = "0.0.0+rev=35c8ebdd9a206da9030c7d275a6c4c69e5e3056d";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-vue";
-      rev = "8b28a02df3165b67723067d744b0c8987a6335ea";
-      hash = "sha256-G2rK+5j++eu1QDxPDzBvEMbvlLW1/Bxxr+IZh+UzAfE=";
+      rev = "35c8ebdd9a206da9030c7d275a6c4c69e5e3056d";
+      hash = "sha256-xC8659adq07IhtGmj4qMSnNZFhagx1jvHr48kW9Ef8c=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-vue";
     requires = [ "html_tags" ];
