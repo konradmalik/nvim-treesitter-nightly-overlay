@@ -285,12 +285,12 @@
   c_sharp = buildGrammar {
     passthru.name = "c_sharp";
     language = "c_sharp";
-    version = "0.0.0+rev=v0.25.1";
+    version = "0.0.0+rev=v0.25.2";
     src = fetchFromGitHub {
       owner = "tree-sitter";
       repo = "tree-sitter-c-sharp";
-      tag = "v0.25.1";
-      hash = "sha256-CANK7Ofumqc1EnY0LsSo2+zcXby5EaQG4QQysh8uG1c=";
+      tag = "v0.25.2";
+      hash = "sha256-GlLMW2+cpNOn18O/gDqGaB2cqkGjE+DOqJ3qhlHHzOw=";
     };
     meta.homepage = "https://github.com/tree-sitter/tree-sitter-c-sharp";
   };
@@ -369,12 +369,12 @@
   cmake = buildGrammar {
     passthru.name = "cmake";
     language = "cmake";
-    version = "0.0.0+rev=v0.7.7";
+    version = "0.0.0+rev=v0.7.8";
     src = fetchFromGitHub {
       owner = "uyha";
       repo = "tree-sitter-cmake";
-      tag = "v0.7.7";
-      hash = "sha256-tCkNNKsXf4LxEpuwrA9qeiHFOnIHwON1sgDBXynNMI0=";
+      tag = "v0.7.8";
+      hash = "sha256-iWHUuUiYjRUZ8T1C47Nsa4+KEYWl2j+Xnm2hSd1o+TU=";
     };
     meta.homepage = "https://github.com/uyha/tree-sitter-cmake";
   };
@@ -894,12 +894,12 @@
   foam = buildGrammar {
     passthru.name = "foam";
     language = "foam";
-    version = "0.0.0+rev=f72e493dadcca6a334c113b4cbaf864460541de4";
+    version = "0.0.0+rev=a7e18f5b6edd1e54f19941e8a7d03d503192dbf5";
     src = fetchFromGitHub {
       owner = "FoamScience";
       repo = "tree-sitter-foam";
-      rev = "f72e493dadcca6a334c113b4cbaf864460541de4";
-      hash = "sha256-UiTvFZtJg+pC4fGW7Gl6rZpAVvY2ONJ0sUsKLeoig7o=";
+      rev = "a7e18f5b6edd1e54f19941e8a7d03d503192dbf5";
+      hash = "sha256-VR17irpcR+f8+spplQ60GQs2gkEMMx4EiAR+UwOFB7g=";
     };
     meta.homepage = "https://github.com/FoamScience/tree-sitter-foam";
   };
@@ -1261,12 +1261,12 @@
   graphql = buildGrammar {
     passthru.name = "graphql";
     language = "graphql";
-    version = "0.0.0+rev=53ca05c707af1d1d01185452378006881815a203";
+    version = "0.0.0+rev=5d140793243a8f4a22e05b099cf597b6d5187fcd";
     src = fetchFromGitHub {
       owner = "joowani";
       repo = "tree-sitter-graphql";
-      rev = "53ca05c707af1d1d01185452378006881815a203";
-      hash = "sha256-Ym276/2j8K/385sI8n31E6uoPbhJCCan5nqgcjxu73A=";
+      rev = "5d140793243a8f4a22e05b099cf597b6d5187fcd";
+      hash = "sha256-FTDmiSWKtgkcB8wz+BNkeHi34zRSygvvi2qTb0QojHg=";
     };
     meta.homepage = "https://github.com/joowani/tree-sitter-graphql";
   };
@@ -2112,12 +2112,12 @@
   mlir = buildGrammar {
     passthru.name = "mlir";
     language = "mlir";
-    version = "0.0.0+rev=1f9d500117b15d8ef0cc80991225f89daed96c29";
+    version = "0.0.0+rev=f7890078a923a3693cfca3cc31bec11bf2672a09";
     src = fetchFromGitHub {
       owner = "artagnon";
       repo = "tree-sitter-mlir";
-      rev = "1f9d500117b15d8ef0cc80991225f89daed96c29";
-      hash = "sha256-ArSqADb32V63U/6loiDjCGJR8m0YaO62ml7/JWXBt64=";
+      rev = "f7890078a923a3693cfca3cc31bec11bf2672a09";
+      hash = "sha256-VD20U3Bx1SqcgxrCckGp9aYQ3LPfazzQbGbwCC7gIvY=";
     };
     meta.homepage = "https://github.com/artagnon/tree-sitter-mlir";
     generate = true;
@@ -2199,12 +2199,12 @@
   nix = buildGrammar {
     passthru.name = "nix";
     language = "nix";
-    version = "0.0.0+rev=a122db16a4d7886c838f5ecc2183d38e35fdb921";
+    version = "0.0.0+rev=962f63aa00c60182c666d2c5375b9950c740bc45";
     src = fetchFromGitHub {
       owner = "nix-community";
       repo = "tree-sitter-nix";
-      rev = "a122db16a4d7886c838f5ecc2183d38e35fdb921";
-      hash = "sha256-qd/9fB/oNGaf1svwaH+2Q9OSEzgCNArCNRL2W26X418=";
+      rev = "962f63aa00c60182c666d2c5375b9950c740bc45";
+      hash = "sha256-cqq9QEP8rQQ5FfEwnwR6BSSGHamzDNFLyspM8E52Qjg=";
     };
     meta.homepage = "https://github.com/nix-community/tree-sitter-nix";
   };
@@ -2729,12 +2729,12 @@
   razor = buildGrammar {
     passthru.name = "razor";
     language = "razor";
-    version = "0.0.0+rev=d4664e409caaea12f73c9525484e3cf88b1cf718";
+    version = "0.0.0+rev=397be7c2f607a7c739f71a9caaa899c1bbc03a82";
     src = fetchFromGitHub {
       owner = "tris203";
       repo = "tree-sitter-razor";
-      rev = "d4664e409caaea12f73c9525484e3cf88b1cf718";
-      hash = "sha256-gmW7eKUKe7B06qLvkEyterVI41vzC07UXvfd0s+S0P0=";
+      rev = "397be7c2f607a7c739f71a9caaa899c1bbc03a82";
+      hash = "sha256-7k5aJdTo5Rp4viXXNv50FS3b4snhV0tEyO8NPwLvEjM=";
     };
     meta.homepage = "https://github.com/tris203/tree-sitter-razor";
   };
@@ -3300,12 +3300,12 @@
   swift = buildGrammar {
     passthru.name = "swift";
     language = "swift";
-    version = "0.0.0+rev=cfa327833a465b80e38add31f0bfe5764d0dc01d";
+    version = "0.0.0+rev=3f7b242a167e9cbcd9fb26e5b6e01a2caaad9e8b";
     src = fetchFromGitHub {
       owner = "alex-pinkus";
       repo = "tree-sitter-swift";
-      rev = "cfa327833a465b80e38add31f0bfe5764d0dc01d";
-      hash = "sha256-2WQHw9sJeDYvWu6bcrxLEnfjL4+tX1Bayfg62gHapfo=";
+      rev = "3f7b242a167e9cbcd9fb26e5b6e01a2caaad9e8b";
+      hash = "sha256-EPOUgfKMrSj7yCYpW5jZYlSDrseYz0FvU6+mqfO1F8k=";
     };
     meta.homepage = "https://github.com/alex-pinkus/tree-sitter-swift";
     generate = true;
@@ -3761,36 +3761,36 @@
   vhs = buildGrammar {
     passthru.name = "vhs";
     language = "vhs";
-    version = "0.0.0+rev=0c6fae9d2cfc5b217bfd1fe84a7678f5917116db";
+    version = "0.0.0+rev=758956ead44468745c675e0432005f05960c77ce";
     src = fetchFromGitHub {
       owner = "charmbracelet";
       repo = "tree-sitter-vhs";
-      rev = "0c6fae9d2cfc5b217bfd1fe84a7678f5917116db";
-      hash = "sha256-o7Q/3wwiCjxO6hBfj1Wxoz2y6+wxLH+oCLiapox7+Hk=";
+      rev = "758956ead44468745c675e0432005f05960c77ce";
+      hash = "sha256-pJm3Kh0TZHkCYLS399Q8AR+YccIXnvDWZJq3DsxPMUc=";
     };
     meta.homepage = "https://github.com/charmbracelet/tree-sitter-vhs";
   };
   vim = buildGrammar {
     passthru.name = "vim";
     language = "vim";
-    version = "0.0.0+rev=ba41904fb44cf53e4ca8bc0ea93715c55ad02b74";
+    version = "0.0.0+rev=c1c86d9eac016c5ae269b2b67fe122a923d66dda";
     src = fetchFromGitHub {
       owner = "tree-sitter-grammars";
       repo = "tree-sitter-vim";
-      rev = "ba41904fb44cf53e4ca8bc0ea93715c55ad02b74";
-      hash = "sha256-l+oC4Y/TOM7BQGw511Za6SDSmLask6nwasx8HvsOln8=";
+      rev = "c1c86d9eac016c5ae269b2b67fe122a923d66dda";
+      hash = "sha256-+QkRCedfIKb0O/lejU5TsXjkV64waMx3cD74zT7JdvM=";
     };
     meta.homepage = "https://github.com/tree-sitter-grammars/tree-sitter-vim";
   };
   vimdoc = buildGrammar {
     passthru.name = "vimdoc";
     language = "vimdoc";
-    version = "0.0.0+rev=b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a";
+    version = "0.0.0+rev=5fa43410e77e8313e95b15606cc422031fa9f530";
     src = fetchFromGitHub {
       owner = "neovim";
       repo = "tree-sitter-vimdoc";
-      rev = "b2d85c1f9d6a756d1d594c49f20cf1a6ee0da03a";
-      hash = "sha256-/nTXlr7ETPvTKbdyFO9Mg2S6GEQ9rHEQEySXA8EB8g0=";
+      rev = "5fa43410e77e8313e95b15606cc422031fa9f530";
+      hash = "sha256-S12/M1/2gzZsvg8EJmxsBq7SgToRel+OyTS25MevTmA=";
     };
     meta.homepage = "https://github.com/neovim/tree-sitter-vimdoc";
   };
